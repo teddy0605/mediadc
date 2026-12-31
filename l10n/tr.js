@@ -80,7 +80,7 @@ OC.L10N.register(
     "Uncheck selected" : "Seçilmişlerin işaretini kaldır",
     "Mark all files in group as resolved" : "Gruptaki tüm dosyaları çözümlenmiş olarak işaretle",
     "Delete all files except the largest one" : "En büyük olan dışındaki tüm dosyaları sil",
-    "Delete files" : "Dosyaları sil",
+    "Delete smallest" : "En küçükleri sil",
     "No matchings found" : "Herhangi bir eşleşme bulunamadı",
     "No duplicates found." : "Herhangi bir çift bulunamadı.",
     "_group _::_groups_" : ["grup","grup"],

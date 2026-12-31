@@ -80,7 +80,7 @@ OC.L10N.register(
     "Uncheck selected" : "Уклони избор са изабраних",
     "Mark all files in group as resolved" : "Означи све фајлове у групи као разрешене",
     "Delete all files except the largest one" : "Обриши све фајлове осим највећег",
-    "Delete files" : "Обриши фајлове",
+    "Delete smallest" : "Обриши најмање",
     "No matchings found" : "Нису пронађена подударања",
     "No duplicates found." : "Нису пронађени дуплкати",
     "_group _::_groups_" : ["група","групе","група"],

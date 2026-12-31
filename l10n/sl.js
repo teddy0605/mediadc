@@ -30,7 +30,7 @@ OC.L10N.register(
     "_Delete selected file_::_Delete selected files_" : ["Izbriši izbrano datoteko","Izbriši izbrani datoteki","Izbriši izbrane datoteke","Izbriši izbrane datoteke"],
     "Duplicates list" : "Seznam podvojenih",
     "Sort groups" : "Razvrsti skupine",
-    "Delete files" : "Izbriši datoteke",
+    "Delete smallest" : "Izbriši najmanjše",
     "Select group" : "Izbor skupine",
     "Page:" : "Stran:",
     "Go to page" : "Skoči na stran",

@@ -68,7 +68,7 @@ OC.L10N.register(
     "Toggle groups" : "Aldatu taldeak",
     "Uncheck selected" : "Desmarkatu hautatuta",
     "Mark all files in group as resolved" : "Markatu taldeko fitxategi guztiak konponduta bezala",
-    "Delete files" : "Ezabatu fitxategiak",
+    "Delete smallest" : "Ezabatu txikienak",
     "No matchings found" : "Ez da bat-etortzerik aurkitu",
     "No duplicates found." : "Ez da bikoizketarik aurkitu.",
     "_group _::_groups_" : ["taldeak","taldeak"],

@@ -12,7 +12,7 @@ OC.L10N.register(
     "Deselect all" : "Скасаваць выбар усіх",
     "Select all" : "Выбраць усе",
     "_Remove file_::_Remove files_" : ["Выдаліць файл","Выдаліць файлы","Выдаліць файлы","Выдаліць файлы"],
-    "Delete files" : "Выдаліць файлы",
+    "Delete smallest" : "Выдаліць найменшыя",
     "_Remove group_::_Remove groups_" : ["Выдаліць групу","Выдаліць групы","Выдаліць групы","Выдаліць групы"],
     "Remove group without deleting files" : "Выдаліць групу без выдалення файлаў",
     "Page:" : "Старонка:",

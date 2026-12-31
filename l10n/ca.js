@@ -9,7 +9,7 @@ OC.L10N.register(
     "_Delete file_::_Delete files_" : ["Suprimeix el fitxer","Suprimeix els fitxers"],
     "Deselect all" : "No seleccionis res",
     "Select all" : "Selecciona-ho tot",
-    "Delete files" : "Suprimeix els fitxers",
+    "Delete smallest" : "Suprimeix els més petits",
     "Select group" : "Selecciona un grup",
     "Duplicate group" : "Grup duplicat",
     "Change to grid view" : "Canvia a la visualització de quadrícula",

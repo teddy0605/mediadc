@@ -11,7 +11,7 @@ OC.L10N.register(
     "_Delete file_::_Delete files_" : ["Usuń plik","Usuń pliki","Usuń pliki","Usuń pliki"],
     "Deselect all" : "Odznacz wszystkie",
     "Select all" : "Wybierz wszystko",
-    "Delete files" : "Usuń pliki",
+    "Delete smallest" : "Usuń najmniejsze",
     "Select group" : "Wybierz grupę",
     "Duplicate group" : "Grupa duplikatów",
     "Go to page" : "Idź do strony",

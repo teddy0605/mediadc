@@ -79,7 +79,7 @@ OC.L10N.register(
     "Uncheck selected" : "Zrušit zaškrtnutí vybraného",
     "Mark all files in group as resolved" : "Označit veškeré soubory ve skupině za vyřešené",
     "Delete all files except the largest one" : "Vymazat veškeré soubory kromě toho největšího",
-    "Delete files" : "Smazat soubory",
+    "Delete smallest" : "Smazat nejmenší",
     "No matchings found" : "Nenalezeny žádné shody",
     "No duplicates found." : "Nenalezeny žádné duplicity.",
     "_group _::_groups_" : ["skupina","skupiny","skupin","skupiny"],

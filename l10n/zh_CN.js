@@ -80,7 +80,7 @@ OC.L10N.register(
     "Uncheck selected" : "取消选中",
     "Mark all files in group as resolved" : "将组内所有文件标记为已解决",
     "Delete all files except the largest one" : "删除除了最大的所有文件",
-    "Delete files" : "删除文件",
+    "Delete smallest" : "删除较小的文件",
     "No matchings found" : "未找到匹配项",
     "No duplicates found." : "未找到重复项",
     "_group _::_groups_" : ["组"],

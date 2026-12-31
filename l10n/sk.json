@@ -78,7 +78,7 @@
     "Uncheck selected" : "Odznačiť vybrané",
     "Mark all files in group as resolved" : "Označiť všetky súbory v skupine ako vyriešené",
     "Delete all files except the largest one" : "Zmazať všetky súbory okrem najväčšieho",
-    "Delete files" : "Zmazať súbory",
+    "Delete smallest" : "Zmazať najmenšie",
     "No matchings found" : "Neboli nájdené žiadne zhody",
     "No duplicates found." : "Nenašli sa žiadne duplikáty.",
     "_group _::_groups_" : ["skupina","skupiny","skupiny","skupiny"],

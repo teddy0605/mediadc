@@ -7,7 +7,7 @@ OC.L10N.register(
     "Export" : "Flytja út",
     "Deselect all" : "Afvelja allt",
     "Select all" : "Select all",
-    "Delete files" : "Eyða skrám",
+    "Delete smallest" : "Eyða þeim minnstu",
     "Go to page" : "Go to page",
     "Change to grid view" : "Skipta í reitasýn",
     "Change to list view" : "Skipta í listasýn",

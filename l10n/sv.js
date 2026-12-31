@@ -12,7 +12,7 @@ OC.L10N.register(
     "_Delete file_::_Delete files_" : ["Radera fil","Radera filer"],
     "Deselect all" : "Avmarkera alla",
     "Select all" : "Välj alla",
-    "Delete files" : "Radera filer",
+    "Delete smallest" : "Radera de minsta",
     "Are you sure you want to remove this group without deleting files?" : "Är du säker på att du vill ta bort den här gruppen utan att ta bort filer?",
     "Select group" : "Välj grupp",
     "Go to page" : "Gå till sida",

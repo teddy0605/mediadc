@@ -11,7 +11,7 @@ OC.L10N.register(
     "_Delete file_::_Delete files_" : ["刪除檔案"],
     "Deselect all" : "取消全選",
     "Select all" : "全選",
-    "Delete files" : "刪除檔案",
+    "Delete smallest" : "刪除較小的檔案",
     "Select group" : "選取群組",
     "Change to grid view" : "變更為網格檢視",
     "Change to list view" : "變更為列表檢視",

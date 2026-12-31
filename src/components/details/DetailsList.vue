@@ -109,7 +109,7 @@
 					<NcButton v-if="checkedDetailGroups.length > 0"
 						v-tooltip="{content: t('mediadc', 'Delete all files except the largest one'), placement: 'top'}"
 						type="tertiary"
-						:aria-label="t('mediadc', 'Delete files')"
+						:aria-label="t('mediadc', 'Delete smallest')"
 						:disabled="batchDeleting"
 						@click="deleteCheckedGroupsFiles">
 						<template v-if="!batchDeleting" #icon>
@@ -118,7 +118,7 @@
 						<template v-else #icon>
 							<NcLoadingIcon :size="20" />
 						</template>
-						{{ t('mediadc', 'Delete files') }}
+						{{ t('mediadc', 'Delete smallest') }}
 					</NcButton>
 					<NcButton v-if="checkedDetailGroups.length > 0"
 						v-tooltip="{content: t('mediadc', 'Mark all files in group as resolved'), placement: 'top'}"

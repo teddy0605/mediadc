@@ -8,7 +8,7 @@ OC.L10N.register(
     "Select file" : "Vælg fil",
     "Deselect all" : "Fravælg alle",
     "Select all" : "Vælg alle",
-    "Delete files" : "Slet filer",
+    "Delete smallest" : "Slet de mindste",
     "Select group" : "Vælg grupper",
     "Duplicate group" : "Dubletgruppe",
     "Change to grid view" : "Skift til gittervisning",

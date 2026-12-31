@@ -78,7 +78,7 @@
     "Uncheck selected" : "取消選擇",
     "Mark all files in group as resolved" : "將群組中的所有檔案標記為已解決",
     "Delete all files except the largest one" : "刪除除最大檔案之外的所有檔案",
-    "Delete files" : "刪除檔案",
+    "Delete smallest" : "刪除較小的檔案",
     "No matchings found" : "找不到符合的項目",
     "No duplicates found." : "沒有找到重複。",
     "_group _::_groups_" : ["群組"],

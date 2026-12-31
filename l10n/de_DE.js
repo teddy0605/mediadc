@@ -80,7 +80,7 @@ OC.L10N.register(
     "Uncheck selected" : "Ausgewählte abwählen",
     "Mark all files in group as resolved" : "Alle Dateien in der Gruppe als gelöst markieren",
     "Delete all files except the largest one" : "Alle Dateien außer der Größten löschen",
-    "Delete files" : "Dateien löschen",
+    "Delete smallest" : "Kleinste löschen",
     "No matchings found" : "Keine Übereinstimmungen gefunden",
     "No duplicates found." : "Keine Duplikate gefunden.",
     "_group _::_groups_" : ["Gruppe","Gruppen"],

@@ -10,7 +10,7 @@ OC.L10N.register(
     "Select file" : "Select file",
     "Deselect all" : "Deselect all",
     "Select all" : "Chagua zote",
-    "Delete files" : "Futa faili",
+    "Delete smallest" : "Futa ndogo zaidi",
     "Select group" : "Select group",
     "Duplicate group" : "Duplicate group",
     "Change to grid view" : "Change to grid view",

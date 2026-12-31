@@ -8,7 +8,7 @@ OC.L10N.register(
     "_Delete file_::_Delete files_" : ["ลบไฟล์"],
     "Deselect all" : "ยกเลิกการเลือกทั้งหมด",
     "Select all" : "เลือกทั้งหมด",
-    "Delete files" : "ลบไฟล์",
+    "Delete smallest" : "ลบไฟล์ที่เล็กกว่า",
     "Remove" : "ลบออก",
     "Confirm" : "ยืนยัน",
     "Decline" : "ปฏิเสธ",
