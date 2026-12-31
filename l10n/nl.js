@@ -10,7 +10,7 @@ OC.L10N.register(
     "Select file" : "Selecteer bestand",
     "Deselect all" : "Deselecteer alles",
     "Select all" : "Alles selecteren",
-    "Delete files" : "Verwijder bestanden",
+    "Delete smallest" : "Verwijder de kleinste",
     "Select group" : "Selecteer groep",
     "Go to page" : "Ga naar pagina",
     "Change to grid view" : "Omschakelen roosterweergave",

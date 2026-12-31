@@ -55,7 +55,7 @@ OC.L10N.register(
     "_Delete selected file_::_Delete selected files_" : ["Poista valittu tiedosto","Poista valitut tiedostot"],
     "Selected groups successfully removed" : "Valitut ryhmät on poistettu onnistuneesti",
     "Duplicates list" : "Duplikaattien lista",
-    "Delete files" : "Poista tiedostot",
+    "Delete smallest" : "Poista pienimmät",
     "_group _::_groups_" : ["ryhmä","ryhmää"],
     "_file_::_files_" : ["tiedosto","tiedostoa"],
     "_Remove group_::_Remove groups_" : ["Poista ryhmä","Poista ryhmät"],

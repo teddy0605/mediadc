@@ -68,7 +68,7 @@ OC.L10N.register(
     "Uncheck selected" : "Kijelölés megszüntetése",
     "Mark all files in group as resolved" : "Minden fájl megoldottnak jelölése a csoportban",
     "Delete all files except the largest one" : "Minden fájl törlése kivéve a legnagyobb méretűt",
-    "Delete files" : "Fájlok törlése",
+    "Delete smallest" : "Legkisebbek törlése",
     "No matchings found" : "Nem található egyezés",
     "No duplicates found." : "Nem található duplikáció.",
     "_group _::_groups_" : ["csoport","csoportok"],

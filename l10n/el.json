@@ -78,7 +78,7 @@
     "Uncheck selected" : "Αποεπιλογή επιλεγμένων",
     "Mark all files in group as resolved" : "Σήμανση όλων των αρχείων της ομάδας ως επιλυμένων",
     "Delete all files except the largest one" : "Διαγραφή όλων των αρχείων εκτός από το μεγαλύτερο",
-    "Delete files" : "Διαγραφή αρχείων",
+    "Delete smallest" : "Διαγραφή των μικρότερων",
     "No matchings found" : "Δεν βρέθηκαν αντιστοιχίσεις",
     "No duplicates found." : "Δεν βρέθηκαν διπλότυπα.",
     "_group _::_groups_" : ["ομάδα ","ομάδες"],

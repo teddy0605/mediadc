@@ -11,7 +11,7 @@ OC.L10N.register(
     "Select all" : "Atzīmēt visu",
     "Failed to delete selected group files" : "Neizdevās izdzēst atlasītās kopas datnes",
     "Duplicates list" : "Dublikātu saraksts",
-    "Delete files" : "Izdzēst datnes",
+    "Delete smallest" : "Izdzēst mazākās",
     "_file_::_files_" : ["datņu","datne","datnes"],
     "Remove" : "Noņemt",
     "Confirm" : "Apstiprināt",

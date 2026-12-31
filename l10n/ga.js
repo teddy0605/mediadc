@@ -80,7 +80,7 @@ OC.L10N.register(
     "Uncheck selected" : "Díthiceáil roghnaithe",
     "Mark all files in group as resolved" : "Marcáil gach comhad sa ghrúpa mar a réitíodh",
     "Delete all files except the largest one" : "Scrios gach comhad ach amháin an ceann is mó",
-    "Delete files" : "Scrios comhaid",
+    "Delete smallest" : "Scrios na cinn is lú",
     "No matchings found" : "Níor aimsíodh aon meaitseáil",
     "No duplicates found." : "Níor aimsíodh aon dúblaigh.",
     "_group _::_groups_" : ["grúpa","grúpaí","grúpaí","grúpaí","grúpaí"],

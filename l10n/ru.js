@@ -70,7 +70,7 @@ OC.L10N.register(
     "Uncheck selected" : "Отменить выбор",
     "Mark all files in group as resolved" : "Пометить все файлы в группе как решенные",
     "Delete all files except the largest one" : "Удалить все файлы, кроме самого большого",
-    "Delete files" : "Удалить файлы",
+    "Delete smallest" : "Удалить самые маленькие",
     "No matchings found" : "Совпадения не найдены",
     "No duplicates found." : "Дубликаты не найдены.",
     "_group _::_groups_" : ["группа","группы","групп","группы"],

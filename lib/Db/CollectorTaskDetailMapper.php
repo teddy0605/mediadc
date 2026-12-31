@@ -123,7 +123,10 @@ class CollectorTaskDetailMapper extends QBMapper {
 			'mdc_t_d.fileid',
 		)
 			->from($this->tableName, 'mdc_t_d')
-			->innerJoin('mdc_t_d', 'filecache', 'f', $qb->expr()->eq('mdc_t_d.fileid', 'f.fileid'))
+			->innerJoin('mdc_t_d', 'filecache', 'f', $qb->expr()->andX(
+				$qb->expr()->eq('mdc_t_d.fileid', 'f.fileid'),
+				$this->notInTrash($qb, 'f'),
+			))
 			->where($qb->expr()->eq('mdc_t_d.task_id', $qb->createNamedParameter($taskId, IQueryBuilder::PARAM_INT)))
 			->andWhere($qb->expr()->eq('mdc_t_d.group_id', $qb->createNamedParameter($groupId, IQueryBuilder::PARAM_INT)))
 			->orderBy('mdc_t_d.group_id', 'ASC')
@@ -157,7 +160,10 @@ class CollectorTaskDetailMapper extends QBMapper {
 			$grouppedFilesSizesFunction,
 		)
 			->from($this->tableName, 'mdc_t_d')
-			->innerJoin('mdc_t_d', 'filecache', 'ocf', 'ocf.fileid=mdc_t_d.fileid')
+			->innerJoin('mdc_t_d', 'filecache', 'ocf', $qb->expr()->andX(
+				$qb->expr()->eq('mdc_t_d.fileid', 'ocf.fileid'),
+				$this->notInTrash($qb, 'ocf'),
+			))
 			->groupBy('mdc_t_d.task_id', 'mdc_t_d.group_id')
 			->having($qb->expr()->eq('mdc_t_d.task_id', $qb->createNamedParameter($taskId, IQueryBuilder::PARAM_INT)))
 			->orderBy('mdc_t_d.group_id', 'ASC')
@@ -196,7 +202,10 @@ class CollectorTaskDetailMapper extends QBMapper {
 			$grouppedFilesSizesFunction,
 		)
 			->from($this->tableName, 'mdc_t_d')
-			->innerJoin('mdc_t_d', 'filecache', 'ocf', 'ocf.fileid=mdc_t_d.fileid')
+			->innerJoin('mdc_t_d', 'filecache', 'ocf', $qb->expr()->andX(
+				$qb->expr()->eq('mdc_t_d.fileid', 'ocf.fileid'),
+				$this->notInTrash($qb, 'ocf'),
+			))
 			->groupBy('mdc_t_d.task_id', 'mdc_t_d.group_id')
 			->having($qb->expr()->eq('mdc_t_d.task_id', $qb->createNamedParameter($taskId, IQueryBuilder::PARAM_INT)))
 			->orderBy('mdc_t_d.group_id', 'ASC')
@@ -212,7 +221,10 @@ class CollectorTaskDetailMapper extends QBMapper {
 			$qb->createFunction('SUM(ocf.size) as filessize'),
 		)
 			->from($this->tableName, 'mdc_t_d')
-			->innerJoin('mdc_t_d', 'filecache', 'ocf', 'ocf.fileid=mdc_t_d.fileid')
+			->innerJoin('mdc_t_d', 'filecache', 'ocf', $qb->expr()->andX(
+				$qb->expr()->eq('mdc_t_d.fileid', 'ocf.fileid'),
+				$this->notInTrash($qb, 'ocf'),
+			))
 			->groupBy('mdc_t_d.task_id', 'mdc_t_d.group_id')
 			->having($qb->expr()->eq('mdc_t_d.task_id', $qb->createNamedParameter($taskId, IQueryBuilder::PARAM_INT)))
 			->setMaxResults($limit)
@@ -254,5 +266,13 @@ class CollectorTaskDetailMapper extends QBMapper {
 			->andWhere($qb->expr()->in('fileid', $qb->createNamedParameter($fileids, IQueryBuilder::PARAM_INT_ARRAY)))
 			->executeStatement();
 		return $result;
+	}
+
+	/**
+	 * A file that was moved to the trash after the scan keeps its file id and its
+	 * row in the file cache. It is not a copy that can be shown or kept anymore.
+	 */
+	private function notInTrash(IQueryBuilder $qb, string $alias): string {
+		return $qb->expr()->notLike($alias . '.path', $qb->createNamedParameter('files_trashbin/%'));
 	}
 }

@@ -6,7 +6,7 @@
     "Export" : "Esportar",
     "_Delete file_::_Delete files_" : ["Desaniciar el ficheru","Desaniciar los ficheros"],
     "Select all" : "Seleicionar too",
-    "Delete files" : "Desaniciar los ficheros",
+    "Delete smallest" : "Desaniciar los más pequeños",
     "Settings successfully updated" : "La configuración anovóse correutamente",
     "Some error occurred while updating settings" : "Prodúxose dalgún error mentanto s'anovaba la configuración",
     "Remove" : "Quitar",

@@ -16,7 +16,7 @@
     "Deselect all" : "Eemalda kogu valik",
     "Select all" : "Vali kõik",
     "Delete all files except the largest one" : "Kustuta kõik failid, välja arvatud kõige suurem",
-    "Delete files" : "Kustuta failid",
+    "Delete smallest" : "Kustuta väikseimad",
     "_Batch actions for %n group_::_Batch actions for %n groups_" : ["Pakktöötlus %n grupi jaoks","Pakktöötlus %n grupi jaoks"],
     "_Remove group_::_Remove groups_" : ["Eemalda grupp","Eemalda gruppe"],
     "Are you sure you want to remove this group without deleting files?" : "Kas oled kindel, et tahad selle grupi eemaldada ilma faile kustutamata?",

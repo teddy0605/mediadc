@@ -78,7 +78,7 @@
     "Uncheck selected" : "إلغاء التحديد",
     "Mark all files in group as resolved" : "ضع علامة تم الحل على جميع الملفات في المجموعة",
     "Delete all files except the largest one" : "حذف جميع الملفات باستثناء الملفات الكبيرة",
-    "Delete files" : "حذف الملفات",
+    "Delete smallest" : "حذف الأصغر",
     "No matchings found" : "لم يتم العثور على أيّ مُطابَقات",
     "No duplicates found." : "لم يتم العثور على أيّ تكرارات",
     "_group _::_groups_" : ["المجموعات","المجموعة","المجموعات","المجموعات","المجموعات","المجموعات"],

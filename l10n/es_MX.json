@@ -7,7 +7,7 @@
     "_Delete file_::_Delete files_" : ["Eliminar archivo","Eliminar archivos","Eliminar archivos"],
     "Deselect all" : "Deseleccionar todo",
     "Select all" : "Seleccionar todo",
-    "Delete files" : "Eliminar archivos",
+    "Delete smallest" : "Eliminar los más pequeños",
     "Select group" : "Seleccionar grupo",
     "Change to grid view" : "Cambiar a la vista de cuadrícula",
     "Change to list view" : "Cambiar a la vista de lista",

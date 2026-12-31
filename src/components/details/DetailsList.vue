@@ -67,11 +67,10 @@
 						style="max-width: 33%;"
 						@input="filterByGroupId">
 				</label>
-				<div class="batch-actions" style="display: flex;">
+				<div class="batch-actions">
 					<NcButton v-tooltip="t('mediadc', 'Toggle duplicate groups')"
 						type="tertiary"
 						:aria-label="t('mediadc', 'Toggle duplicate groups')"
-						style="margin-right: 10px;"
 						@click="toggleGroups">
 						<template #icon>
 							<span class="icon-category-organization" />
@@ -109,7 +108,7 @@
 					<NcButton v-if="checkedDetailGroups.length > 0"
 						v-tooltip="{content: t('mediadc', 'Delete all files except the largest one'), placement: 'top'}"
 						type="tertiary"
-						:aria-label="t('mediadc', 'Delete files')"
+						:aria-label="t('mediadc', 'Delete smallest')"
 						:disabled="batchDeleting"
 						@click="deleteCheckedGroupsFiles">
 						<template v-if="!batchDeleting" #icon>
@@ -118,7 +117,7 @@
 						<template v-else #icon>
 							<NcLoadingIcon :size="20" />
 						</template>
-						{{ t('mediadc', 'Delete files') }}
+						{{ t('mediadc', 'Delete smallest') }}
 					</NcButton>
 					<NcButton v-if="checkedDetailGroups.length > 0"
 						v-tooltip="{content: t('mediadc', 'Mark all files in group as resolved'), placement: 'top'}"
@@ -517,12 +516,20 @@ export default {
 
 .filters {
 	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
 	align-items: center;
 	justify-content: space-between;
 	padding: 5px 10px;
 	margin: 10px 0;
 	border: 1px solid var(--color-border-dark);
 	border-radius: var(--border-radius-large);
+}
+
+.batch-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 5px 10px;
 }
 
 input#group-id-filter {
