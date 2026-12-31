@@ -114,6 +114,9 @@ dav="$BASE/remote.php/dav/files/$ADMIN"
 curl_admin -f -o /dev/null -X MKCOL "$dav/ci-dups"
 for f in a.png b.png; do curl_admin -f -o /dev/null -T tests/cat.png "$dav/ci-dups/$f"; done
 curl_admin -f -o /dev/null -T tests/cat.hif "$dav/ci-dups/c.hif"
+# The same picture in a larger file: PNG readers ignore what follows the image.
+{ cat tests/cat.png; head -c 100000 /dev/zero; } > "$apps/largest.png"
+curl_admin -f -o /dev/null -T "$apps/largest.png" "$dav/ci-dups/largest.png"
 fid=$(curl_admin -X PROPFIND -H 'Depth: 0' \
   --data '<?xml version="1.0"?><d:propfind xmlns:d="DAV:" xmlns:oc="http://owncloud.org/ns"><d:prop><oc:fileid/></d:prop></d:propfind>' \
   "$dav/ci-dups" | sed -n 's:.*<oc\:fileid>\([0-9]*\)</oc\:fileid>.*:\1:p')
@@ -139,6 +142,15 @@ print(f"  info scanned {t['files_scanned']}/{t['files_total']} files, {len(group
 sys.exit(0 if t["finished_time"] and len(groups) >= 1 and not t["errors"] else 1)
 PY
   then ok "task $tid finished and found the duplicates"; else bad "task $tid: not finished or no duplicates"; fi
+
+  echo "Delete duplicates, keep the largest"
+  # The largest copy goes to the trash after the scan, so it must not be the one that is kept.
+  curl_admin -f -o /dev/null -X DELETE "$dav/ci-dups/largest.png"
+  gid=$(python3 -c 'import json,sys; print(json.loads(sys.argv[1])["collectorTaskDetails"][0]["group_id"])' "$task")
+  curl_admin -o /dev/null -X POST -H 'Content-Type: application/json' \
+    "$BASE/index.php/apps/mediadc/api/v1/tasks/$tid/details/delete" --data "{\"groupIds\": [$gid]}"
+  left=$(curl_admin -X PROPFIND -H 'Depth: 1' "$dav/ci-dups" | { grep -oE '/ci-dups/[ab]\.png' || true; } | sort -u | wc -l | tr -d ' ')
+  if [ "$left" = 1 ]; then ok "one copy is left"; else bad "$left copies left (want 1)"; fi
 fi
 
 if [ "$fails" -gt 0 ]; then echo "$fails check(s) failed"; exit 1; fi

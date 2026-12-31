@@ -837,13 +837,19 @@ class CollectorService {
 	 */
 	public function deleteTaskDetailGroupsFiles(int $taskId, array $groupIds) {
 		$result = [];
+		$collectorTask = null;
 		foreach ($groupIds as $groupId) {
 			$groupFiles = $this->tasksDetailsMapper->findAllByGroupIdSize($taskId, $groupId);
+			if (count($groupFiles) === 0) {
+				// All files of the group were deleted since the scan
+				$this->tasksDetailsMapper->deleteDetailGroup($taskId, intval($groupId));
+				$result[] = intval($groupId);
+				continue;
+			}
 			$largestFileId = array_splice($groupFiles, 0, 1)[0];
 			$this->tasksDetailsMapper->deleteGroupFiles($taskId, $groupId, [$largestFileId]);
 			$this->markResolvedPhoto($largestFileId, true);
 			$this->markResolvedVideo($largestFileId, true);
-			$collectorTask = null;
 			foreach ($groupFiles as $fileId) {
 				$deleteFileResult = $this->deleteTaskDetailFile($taskId, $groupId, $fileId, false);
 				if ($deleteFileResult['success']) {
